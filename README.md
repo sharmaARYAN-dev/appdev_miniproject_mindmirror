@@ -10,7 +10,6 @@
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.9.2-blue.svg)](https://flutter.dev/)
 [![Firebase](https://img.shields.io/badge/Firebase-Enabled-orange.svg)](https://firebase.google.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---
 
@@ -275,18 +274,12 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
 ## 👨‍💻 Author
 
 **Aryan Sharma**
 
 - GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+-instagram: @shaaryannnn
 
 ---
 
@@ -294,14 +287,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Cognitive Bias Data**: Based on research from psychology and behavioral economics
 - **Icons**: Material Design Icons
-- **Inspiration**: Daniel Kahneman's "Thinking, Fast and Slow"
-
----
-
-## 📞 Support
-
-For support, email [your.email@example.com](mailto:your.email@example.com) or open an issue in the repository.
-
----
 
 <p align="center">Made with ❤️ using Flutter</p>
