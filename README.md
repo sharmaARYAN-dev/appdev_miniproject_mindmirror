@@ -278,7 +278,7 @@ Contributions are welcome! Please follow these steps:
 
 **Aryan Sharma**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@aryansharma](https://github.com/sharmaARYAN-dev)
 -instagram: @shaaryannnn
 
 ---
