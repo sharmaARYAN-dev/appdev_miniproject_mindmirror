@@ -1,0 +1,300 @@
+[
+    {
+        "id": "scenario_social_media_1",
+        "title": "The Viral Post",
+        "description": "Social media misinformation scenario",
+        "category": "Social Media",
+        "difficulty": "easy",
+        "context": "You see a shocking news article shared by multiple friends on social media claiming that a popular food causes cancer. The article has thousands of shares and emotional comments. You haven't heard about this from any major news outlets.",
+        "tags": [
+            "social",
+            "misinformation",
+            "health"
+        ],
+        "choices": [
+            {
+                "id": "choice_1",
+                "text": "Share it immediately to warn your friends and family",
+                "associatedBiases": [
+                    {
+                        "biasId": "bandwagon_effect",
+                        "strength": 0.9
+                    },
+                    {
+                        "biasId": "availability_heuristic",
+                        "strength": 0.7
+                    }
+                ],
+                "rationale": "You're following the crowd without verification and being influenced by the emotional impact and visibility of the post."
+            },
+            {
+                "id": "choice_2",
+                "text": "Check if reputable health organizations have reported this",
+                "associatedBiases": [],
+                "rationale": "This is rational. You're seeking credible sources before accepting or sharing information."
+            },
+            {
+                "id": "choice_3",
+                "text": "Ignore it completely since you've never heard of it before",
+                "associatedBiases": [
+                    {
+                        "biasId": "normalcy_bias",
+                        "strength": 0.6
+                    }
+                ],
+                "rationale": "Dismissing information solely because it's unfamiliar, without investigation."
+            },
+            {
+                "id": "choice_4",
+                "text": "Believe it because so many people are sharing it",
+                "associatedBiases": [
+                    {
+                        "biasId": "bandwagon_effect",
+                        "strength": 1.0
+                    }
+                ],
+                "rationale": "Assuming truth based on popularity rather than evidence."
+            }
+        ]
+    },
+    {
+        "id": "scenario_career_1",
+        "title": "The Job Offer Dilemma",
+        "description": "Career decision with competing offers",
+        "category": "Career",
+        "difficulty": "medium",
+        "context": "You receive two job offers. Company A offers ₹15 LPA with great work-life balance but slower career growth. Company B offers ₹18 LPA with faster growth but requires 60-hour weeks. Your friend who works at Company B constantly posts about their luxury lifestyle on Instagram.",
+        "tags": [
+            "career",
+            "decision-making",
+            "lifestyle"
+        ],
+        "choices": [
+            {
+                "id": "choice_1",
+                "text": "Choose Company B because of the higher salary and your friend's lifestyle",
+                "associatedBiases": [
+                    {
+                        "biasId": "anchoring_bias",
+                        "strength": 0.8
+                    },
+                    {
+                        "biasId": "bandwagon_effect",
+                        "strength": 0.7
+                    }
+                ],
+                "rationale": "You're anchoring on the salary number and being influenced by your friend's curated social media presence."
+            },
+            {
+                "id": "choice_2",
+                "text": "List your priorities and evaluate both offers against them",
+                "associatedBiases": [],
+                "rationale": "Rational approach. You're making a structured decision based on your personal values and goals."
+            },
+            {
+                "id": "choice_3",
+                "text": "Choose Company A because you're afraid of burnout",
+                "associatedBiases": [
+                    {
+                        "biasId": "loss_aversion",
+                        "strength": 0.6
+                    }
+                ],
+                "rationale": "Making a decision primarily based on fear rather than balanced evaluation."
+            },
+            {
+                "id": "choice_4",
+                "text": "Flip a coin since both seem equally good",
+                "associatedBiases": [
+                    {
+                        "biasId": "analysis_paralysis",
+                        "strength": 0.5
+                    }
+                ],
+                "rationale": "Avoiding the decision-making process entirely due to difficulty in choosing."
+            }
+        ]
+    },
+    {
+        "id": "scenario_health_1",
+        "title": "The Miracle Supplement",
+        "description": "Health product evaluation",
+        "category": "Health",
+        "difficulty": "easy",
+        "context": "You see an advertisement for a 'miracle' supplement that claims to boost immunity, increase energy, and help with weight loss. It has hundreds of 5-star reviews and celebrity endorsements. The price is ₹5,000 for a month's supply. No scientific studies are mentioned.",
+        "tags": [
+            "health",
+            "consumer",
+            "marketing"
+        ],
+        "choices": [
+            {
+                "id": "choice_1",
+                "text": "Buy it immediately because of the celebrity endorsements",
+                "associatedBiases": [
+                    {
+                        "biasId": "authority_bias",
+                        "strength": 0.9
+                    },
+                    {
+                        "biasId": "bandwagon_effect",
+                        "strength": 0.7
+                    }
+                ],
+                "rationale": "Trusting celebrities over scientific evidence and following the crowd."
+            },
+            {
+                "id": "choice_2",
+                "text": "Research scientific studies and consult a doctor",
+                "associatedBiases": [],
+                "rationale": "Rational. Seeking expert medical advice and evidence-based information."
+            },
+            {
+                "id": "choice_3",
+                "text": "Buy it because the reviews can't all be fake",
+                "associatedBiases": [
+                    {
+                        "biasId": "bandwagon_effect",
+                        "strength": 0.8
+                    }
+                ],
+                "rationale": "Assuming reviews are genuine without considering paid or fake reviews."
+            },
+            {
+                "id": "choice_4",
+                "text": "Reject it because supplements never work",
+                "associatedBiases": [
+                    {
+                        "biasId": "confirmation_bias",
+                        "strength": 0.6
+                    }
+                ],
+                "rationale": "Dismissing based on preconceived beliefs without evaluation."
+            }
+        ]
+    },
+    {
+        "id": "scenario_shopping_1",
+        "title": "The Limited Time Offer",
+        "description": "Consumer decision under time pressure",
+        "category": "Shopping",
+        "difficulty": "easy",
+        "context": "You're browsing online and see a laptop you've been considering. A banner says 'FLASH SALE - 50% OFF - ONLY 2 HOURS LEFT!' The original price shows ₹80,000 crossed out, now ₹40,000. You haven't compared prices elsewhere yet.",
+        "tags": [
+            "shopping",
+            "consumer",
+            "scarcity"
+        ],
+        "choices": [
+            {
+                "id": "choice_1",
+                "text": "Buy immediately before the deal expires",
+                "associatedBiases": [
+                    {
+                        "biasId": "scarcity_bias",
+                        "strength": 0.9
+                    },
+                    {
+                        "biasId": "anchoring_bias",
+                        "strength": 0.7
+                    }
+                ],
+                "rationale": "Reacting to artificial urgency and anchoring on the inflated 'original' price."
+            },
+            {
+                "id": "choice_2",
+                "text": "Quickly check prices on other websites and reviews",
+                "associatedBiases": [],
+                "rationale": "Rational. Taking time to verify the deal despite time pressure."
+            },
+            {
+                "id": "choice_3",
+                "text": "Ignore it because all flash sales are scams",
+                "associatedBiases": [
+                    {
+                        "biasId": "confirmation_bias",
+                        "strength": 0.6
+                    }
+                ],
+                "rationale": "Dismissing based on generalization without evaluation."
+            },
+            {
+                "id": "choice_4",
+                "text": "Buy it and tell friends about the amazing deal",
+                "associatedBiases": [
+                    {
+                        "biasId": "scarcity_bias",
+                        "strength": 0.9
+                    },
+                    {
+                        "biasId": "bandwagon_effect",
+                        "strength": 0.5
+                    }
+                ],
+                "rationale": "Acting on urgency and wanting others to validate your decision."
+            }
+        ]
+    },
+    {
+        "id": "scenario_relationship_1",
+        "title": "The First Impression",
+        "description": "Social judgment scenario",
+        "category": "Relationships",
+        "difficulty": "medium",
+        "context": "You meet someone new at a party. They're wearing expensive clothes and mention they went to an IIT. They dominate the conversation and name-drop famous people they know. Later, a mutual friend tells you this person is actually very kind and volunteers at an NGO every weekend.",
+        "tags": [
+            "social",
+            "relationships",
+            "judgment"
+        ],
+        "choices": [
+            {
+                "id": "choice_1",
+                "text": "Avoid them because they seem arrogant and show-off",
+                "associatedBiases": [
+                    {
+                        "biasId": "halo_effect",
+                        "strength": 0.8
+                    },
+                    {
+                        "biasId": "fundamental_attribution_error",
+                        "strength": 0.7
+                    }
+                ],
+                "rationale": "Judging their entire character based on first impression and behavior in one context."
+            },
+            {
+                "id": "choice_2",
+                "text": "Give them another chance and get to know them better",
+                "associatedBiases": [],
+                "rationale": "Rational. Recognizing that first impressions can be misleading and people are complex."
+            },
+            {
+                "id": "choice_3",
+                "text": "Befriend them because they seem successful and well-connected",
+                "associatedBiases": [
+                    {
+                        "biasId": "halo_effect",
+                        "strength": 0.9
+                    },
+                    {
+                        "biasId": "authority_bias",
+                        "strength": 0.6
+                    }
+                ],
+                "rationale": "Being impressed by status symbols and credentials without knowing their character."
+            },
+            {
+                "id": "choice_4",
+                "text": "Dismiss the friend's information as they're just being defensive",
+                "associatedBiases": [
+                    {
+                        "biasId": "confirmation_bias",
+                        "strength": 0.8
+                    }
+                ],
+                "rationale": "Rejecting information that contradicts your first impression."
+            }
+        ]
+    }
+]

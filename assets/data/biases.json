@@ -1,0 +1,638 @@
+[
+  {
+    "id": "sunk_cost_fallacy",
+    "name": "Sunk Cost Fallacy",
+    "shortDescription": "Continuing a behavior or endeavor as a result of previously invested resources.",
+    "detailedDescription": "The phenomenon where a person is reluctant to abandon a strategy or course of action because they have invested heavily in it, even when it is clear that abandonment would be more beneficial.",
+    "example": "Finishing a boring movie just because you paid for the ticket.",
+    "tags": [
+      "decision-making",
+      "investment",
+      "loss-aversion"
+    ]
+  },
+  {
+    "id": "dunning_kruger_effect",
+    "name": "Dunning-Kruger Effect",
+    "shortDescription": "People with low ability at a task overestimate their ability.",
+    "detailedDescription": "A cognitive bias whereby people with low ability, expertise, or experience regarding a certain type of task or area of knowledge tend to overestimate their ability or knowledge.",
+    "example": "An amateur chess player thinking they can beat a grandmaster after learning the basic moves.",
+    "tags": [
+      "self-perception",
+      "competence",
+      "overconfidence"
+    ]
+  },
+  {
+    "id": "anchoring_bias",
+    "name": "Anchoring Bias",
+    "shortDescription": "Relying too heavily on the first piece of information offered.",
+    "detailedDescription": "A cognitive bias where an individual depends too heavily on an initial piece of information offered (considered to be the 'anchor') when making decisions.",
+    "example": "Seeing a shirt cost ₹5000 first, so a ₹2000 shirt seems cheap, even if it's actually expensive.",
+    "tags": [
+      "negotiation",
+      "pricing",
+      "decision-making"
+    ]
+  },
+  {
+    "id": "confirmation_bias",
+    "name": "Confirmation Bias",
+    "shortDescription": "Searching for information that confirms one's pre-existing beliefs.",
+    "detailedDescription": "The tendency to search for, interpret, favor, and recall information in a way that confirms or supports one's prior beliefs or values.",
+    "example": "Only reading news sources that agree with your political views.",
+    "tags": [
+      "belief",
+      "information-processing",
+      "perception"
+    ]
+  },
+  {
+    "id": "availability_heuristic",
+    "name": "Availability Heuristic",
+    "shortDescription": "Overestimating the importance of information that is available.",
+    "detailedDescription": "A mental shortcut that relies on immediate examples that come to a given person's mind when evaluating a specific topic, concept, method or decision.",
+    "example": "Thinking plane crashes are common because you saw one on the news, despite them being rare.",
+    "tags": [
+      "risk-assessment",
+      "memory",
+      "probability"
+    ]
+  },
+  {
+    "id": "bandwagon_effect",
+    "name": "Bandwagon Effect",
+    "shortDescription": "Doing something primarily because other people are doing it.",
+    "detailedDescription": "The tendency to do (or believe) things because many other people do (or believe) the same.",
+    "example": "Buying a specific brand of phone just because all your friends have it.",
+    "tags": [
+      "social",
+      "conformity",
+      "trends"
+    ]
+  },
+  {
+    "id": "halo_effect",
+    "name": "Halo Effect",
+    "shortDescription": "Overall impression of a person influences how we feel and think about their character.",
+    "detailedDescription": "The tendency for positive impressions of a person, company, brand, or product in one area to positively influence one's opinion or feelings in other areas.",
+    "example": "Assuming a good-looking person is also intelligent and kind.",
+    "tags": [
+      "social",
+      "judgment",
+      "perception"
+    ]
+  },
+  {
+    "id": "gamblers_fallacy",
+    "name": "Gambler's Fallacy",
+    "shortDescription": "Believing that future probabilities are altered by past events.",
+    "detailedDescription": "The incorrect belief that, if a particular event occurs more frequently than normal during the past, it is less likely to happen in the future (or vice versa).",
+    "example": "Thinking a coin is 'due' to land on heads after landing on tails 5 times in a row.",
+    "tags": [
+      "probability",
+      "logic",
+      "gambling"
+    ]
+  },
+  {
+    "id": "framing_effect",
+    "name": "Framing Effect",
+    "shortDescription": "Drawing different conclusions from the same information, depending on how that information is presented.",
+    "detailedDescription": "A cognitive bias where people decide on options based on whether the options are presented with positive or negative connotations; e.g. as a loss or as a gain.",
+    "example": "Preferring meat that is '90% lean' over meat that is '10% fat'.",
+    "tags": [
+      "marketing",
+      "communication",
+      "perception"
+    ]
+  },
+  {
+    "id": "negativity_bias",
+    "name": "Negativity Bias",
+    "shortDescription": "Giving more weight to negative experiences than positive ones.",
+    "detailedDescription": "The notion that, even when of equal intensity, things of a more negative nature (e.g. unpleasant thoughts, emotions, or social interactions) have a greater effect on one's psychological state and processes than neutral or positive things.",
+    "example": "Dwelling on one insult despite receiving ten compliments.",
+    "tags": [
+      "emotion",
+      "memory",
+      "perception"
+    ]
+  },
+  {
+    "id": "outcome_bias",
+    "name": "Outcome Bias",
+    "shortDescription": "Judging a decision based on its outcome rather than the quality of the decision at the time it was made.",
+    "detailedDescription": "An error made in evaluating the quality of a decision when the outcome of that decision is already known.",
+    "example": "Praising a gambler for betting their life savings because they won, ignoring the risk.",
+    "tags": [
+      "judgment",
+      "decision-making",
+      "hindsight"
+    ]
+  },
+  {
+    "id": "authority_bias",
+    "name": "Authority Bias",
+    "shortDescription": "The tendency to attribute greater accuracy to the opinion of an authority figure.",
+    "detailedDescription": "The tendency to attribute greater accuracy to the opinion of an authority figure (unrelated to its content) and be more influenced by that opinion.",
+    "example": "Buying a toothpaste just because a generic 'doctor' in a commercial recommended it.",
+    "tags": [
+      "social",
+      "influence",
+      "obedience"
+    ]
+  },
+  {
+    "id": "spotlight_effect",
+    "name": "Spotlight Effect",
+    "shortDescription": "Overestimating how much others notice our appearance or behavior.",
+    "detailedDescription": "The phenomenon where people tend to believe they are being noticed more than they really are.",
+    "example": "Thinking everyone is staring at a small stain on your shirt.",
+    "tags": [
+      "social",
+      "self-perception",
+      "anxiety"
+    ]
+  },
+  {
+    "id": "survivorship_bias",
+    "name": "Survivorship Bias",
+    "shortDescription": "Concentrating on the people or things that made it past some selection process and overlooking those that did not.",
+    "detailedDescription": "The logical error of concentrating on the people or things that made it past some selection process and overlooking those that did not, typically because of their lack of visibility.",
+    "example": "Thinking dropping out of college leads to success because of Bill Gates and Mark Zuckerberg, ignoring the millions who dropped out and failed.",
+    "tags": [
+      "logic",
+      "statistics",
+      "success"
+    ]
+  },
+  {
+    "id": "zero_risk_bias",
+    "name": "Zero-Risk Bias",
+    "shortDescription": "Preferring the complete elimination of a risk even when alternative options produce a greater reduction in overall risk.",
+    "detailedDescription": "A tendency to prefer the complete elimination of a risk even when alternative options produce a greater reduction in overall risk.",
+    "example": "Choosing a plan that eliminates a small risk entirely over one that reduces a huge risk significantly.",
+    "tags": [
+      "risk-assessment",
+      "decision-making",
+      "safety"
+    ]
+  },
+  {
+    "id": "decoy_effect",
+    "name": "Decoy Effect",
+    "shortDescription": "Changing preference between two options when a third, asymmetrically dominated option is presented.",
+    "detailedDescription": "The phenomenon where consumers will tend to have a specific change in preference between two options when also presented with a third option that is asymmetrically dominated.",
+    "example": "Buying the large popcorn because it's only slightly more expensive than the medium, which was added just to make the large look like a deal.",
+    "tags": [
+      "marketing",
+      "pricing",
+      "consumer"
+    ]
+  },
+  {
+    "id": "fundamental_attribution_error",
+    "name": "Fundamental Attribution Error",
+    "shortDescription": "Overemphasizing personality-based explanations for behaviors observed in others.",
+    "detailedDescription": "The tendency for people to under-emphasize situational explanations for an individual's observed behavior while over-emphasizing dispositional and personality-based explanations.",
+    "example": "Thinking someone is mean because they cut you off in traffic, not realizing they might be rushing to the hospital.",
+    "tags": [
+      "social",
+      "judgment",
+      "attribution"
+    ]
+  },
+  {
+    "id": "ikea_effect",
+    "name": "IKEA Effect",
+    "shortDescription": "Placing a disproportionately high value on products they partially created.",
+    "detailedDescription": "A cognitive bias in which consumers place a disproportionately high value on products they partially created.",
+    "example": "Thinking a shelf you built yourself is better than a factory-made one, even if it's crooked.",
+    "tags": [
+      "value",
+      "effort",
+      "ownership"
+    ]
+  },
+  {
+    "id": "ben_franklin_effect",
+    "name": "Ben Franklin Effect",
+    "shortDescription": "A person who has performed a favor for someone is more likely to do another favor for that person.",
+    "detailedDescription": "A proposed psychological phenomenon: a person who has already performed a favor for another person is more likely to do another favor for the other than if they had received a favor from that person.",
+    "example": "Asking a colleague for a small favor to get them to like you more.",
+    "tags": [
+      "social",
+      "relationships",
+      "influence"
+    ]
+  },
+  {
+    "id": "bystander_effect",
+    "name": "Bystander Effect",
+    "shortDescription": "Individuals are less likely to offer help to a victim when other people are present.",
+    "detailedDescription": "A social psychological phenomenon in which individuals are less likely to offer help to a victim when other people are present.",
+    "example": "Seeing someone fall in a crowded street and assuming someone else will help.",
+    "tags": [
+      "social",
+      "responsibility",
+      "action"
+    ]
+  },
+  {
+    "id": "optimism_bias",
+    "name": "Optimism Bias",
+    "shortDescription": "Overestimating the likelihood of positive events and underestimating negative ones.",
+    "detailedDescription": "A cognitive bias that causes someone to believe that they themselves are less likely to experience a negative event.",
+    "example": "Smoking cigarettes while believing you won't get cancer.",
+    "tags": [
+      "risk-assessment",
+      "future",
+      "belief"
+    ]
+  },
+  {
+    "id": "pessimism_bias",
+    "name": "Pessimism Bias",
+    "shortDescription": "Overestimating the likelihood of negative events.",
+    "detailedDescription": "The tendency for some people, especially those suffering from depression, to overestimate the likelihood of negative things happening to them.",
+    "example": "Assuming you will fail a test even though you studied hard.",
+    "tags": [
+      "emotion",
+      "future",
+      "belief"
+    ]
+  },
+  {
+    "id": "placebo_effect",
+    "name": "Placebo Effect",
+    "shortDescription": "A beneficial effect produced by a placebo drug or treatment.",
+    "detailedDescription": "A beneficial effect, produced by a placebo drug or treatment, that cannot be attributed to the properties of the placebo itself, and must therefore be due to the patient's belief in that treatment.",
+    "example": "Feeling better after taking a sugar pill because you thought it was medicine.",
+    "tags": [
+      "health",
+      "belief",
+      "perception"
+    ]
+  },
+  {
+    "id": "reactance",
+    "name": "Reactance",
+    "shortDescription": "Doing the opposite of what someone wants you to do out of a need to resist a perceived attempt to constrain your freedom of choice.",
+    "detailedDescription": "A motivational reaction to offers, persons, rules, or regulations that threaten or eliminate specific behavioral freedoms.",
+    "example": "A teenager dyeing their hair blue specifically because their parents told them not to.",
+    "tags": [
+      "behavior",
+      "resistance",
+      "freedom"
+    ]
+  },
+  {
+    "id": "self_serving_bias",
+    "name": "Self-Serving Bias",
+    "shortDescription": "Attributing positive events to own character but negative events to external factors.",
+    "detailedDescription": "The common human tendency to attribute one's successes to personal characteristics, and one's failures to factors beyond one's control.",
+    "example": "Taking credit for a project's success but blaming the team for its failure.",
+    "tags": [
+      "ego",
+      "attribution",
+      "responsibility"
+    ]
+  },
+  {
+    "id": "status_quo_bias",
+    "name": "Status Quo Bias",
+    "shortDescription": "Preferring things to stay the same.",
+    "detailedDescription": "An emotional bias; a preference for the current state of affairs. The current baseline (or status quo) is taken as a reference point, and any change from that baseline is perceived as a loss.",
+    "example": "Sticking with a terrible internet provider just to avoid the hassle of switching.",
+    "tags": [
+      "change",
+      "decision-making",
+      "comfort"
+    ]
+  },
+  {
+    "id": "belief_bias",
+    "name": "Belief Bias",
+    "shortDescription": "Judging the strength of arguments based on the plausibility of their conclusion rather than how strongly they support that conclusion.",
+    "detailedDescription": "The tendency to judge the strength of arguments based on the plausibility of their conclusion rather than how strongly they support that conclusion.",
+    "example": "Accepting a flawed argument because you agree with the conclusion.",
+    "tags": [
+      "logic",
+      "reasoning",
+      "belief"
+    ]
+  },
+  {
+    "id": "blind_spot_bias",
+    "name": "Blind Spot Bias",
+    "shortDescription": "Recognizing the impact of biases on the judgment of others, while failing to see the impact of biases on one's own judgment.",
+    "detailedDescription": "The cognitive bias of recognizing the impact of biases on the judgment of others, while failing to see the impact of biases on one's own judgment.",
+    "example": "Thinking 'everyone else is biased, but I am objective'.",
+    "tags": [
+      "self-perception",
+      "meta-cognition",
+      "blindness"
+    ]
+  },
+  {
+    "id": "choice_supportive_bias",
+    "name": "Choice-Supportive Bias",
+    "shortDescription": "Retroactively ascribing positive attributes to an option one has selected.",
+    "detailedDescription": "The tendency to retroactively ascribe positive attributes to an option one has selected and/or to demote the forgone options.",
+    "example": "Convincing yourself that the car you bought is the best, ignoring its flaws.",
+    "tags": [
+      "decision-making",
+      "memory",
+      "justification"
+    ]
+  },
+  {
+    "id": "clustering_illusion",
+    "name": "Clustering Illusion",
+    "shortDescription": "The tendency to erroneously consider the inevitable 'streaks' or 'clusters' arising in small samples from random distributions to be non-random.",
+    "detailedDescription": "The tendency to erroneously consider the inevitable 'streaks' or 'clusters' arising in small samples from random distributions to be non-random.",
+    "example": "Seeing a pattern in lottery numbers where none exists.",
+    "tags": [
+      "pattern-recognition",
+      "randomness",
+      "statistics"
+    ]
+  },
+  {
+    "id": "conjunction_fallacy",
+    "name": "Conjunction Fallacy",
+    "shortDescription": "Assuming that specific conditions are more probable than a single general one.",
+    "detailedDescription": "The fallacy that occurs when it is assumed that specific conditions are more probable than a single general one.",
+    "example": "Thinking Linda is more likely to be a 'feminist bank teller' than just a 'bank teller'.",
+    "tags": [
+      "probability",
+      "logic",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "curse_of_knowledge",
+    "name": "Curse of Knowledge",
+    "shortDescription": "When better-informed people find it extremely difficult to think about problems from the perspective of lesser-informed people.",
+    "detailedDescription": "A cognitive bias that occurs when an individual, communicating with other individuals, unknowingly assumes that the others have the background to understand.",
+    "example": "A professor explaining a complex topic using jargon that students don't understand.",
+    "tags": [
+      "communication",
+      "empathy",
+      "teaching"
+    ]
+  },
+  {
+    "id": "declinism",
+    "name": "Declinism",
+    "shortDescription": "The belief that a society or institution is tending towards decline.",
+    "detailedDescription": "The belief that a society or institution is tending towards decline. Particularly, it is the predisposition to view the past more favorably (rosy retrospection) and future negatively.",
+    "example": "Thinking 'things were better in the old days' despite objective improvements in quality of life.",
+    "tags": [
+      "memory",
+      "perception",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "distinction_bias",
+    "name": "Distinction Bias",
+    "shortDescription": "Viewing two options as more distinctive when evaluating them simultaneously than when evaluating them separately.",
+    "detailedDescription": "The tendency to view two options as more distinctive when evaluating them simultaneously than when evaluating them separately.",
+    "example": "Obsessing over small differences between two TVs in a store that you wouldn't notice at home.",
+    "tags": [
+      "comparison",
+      "decision-making",
+      "perception"
+    ]
+  },
+  {
+    "id": "empathy_gap",
+    "name": "Empathy Gap",
+    "shortDescription": "Underestimating the influence or strength of feelings, in either oneself or others.",
+    "detailedDescription": "A cognitive bias in which people underestimate the influences of visceral drives on their own attitudes, preferences, and behaviors.",
+    "example": "Promising to diet when you're full, then breaking it when you're hungry.",
+    "tags": [
+      "emotion",
+      "self-control",
+      "prediction"
+    ]
+  },
+  {
+    "id": "endowment_effect",
+    "name": "Endowment Effect",
+    "shortDescription": "People ascribe more value to things merely because they own them.",
+    "detailedDescription": "The hypothesis that people ascribe more value to things merely because they own them.",
+    "example": "Refusing to sell a mug for ₹100 even though you wouldn't pay ₹50 for it.",
+    "tags": [
+      "value",
+      "ownership",
+      "loss-aversion"
+    ]
+  },
+  {
+    "id": "forer_effect",
+    "name": "Forer Effect (Barnum Effect)",
+    "shortDescription": "Individuals give high accuracy ratings to descriptions of their personality that supposedly are tailored specifically for them, but are in fact vague and general.",
+    "detailedDescription": "The observation that individuals will give high accuracy ratings to descriptions of their personality that supposedly are tailored specifically for them, but are in fact vague and general enough to apply to a wide range of people.",
+    "example": "Believing a horoscope that says 'you have a need for other people to like and admire you'.",
+    "tags": [
+      "belief",
+      "personality",
+      "validation"
+    ]
+  },
+  {
+    "id": "groupthink",
+    "name": "Groupthink",
+    "shortDescription": "The practice of thinking or making decisions as a group in a way that discourages creativity or individual responsibility.",
+    "detailedDescription": "A psychological phenomenon that occurs within a group of people in which the desire for harmony or conformity in the group results in an irrational or dysfunctional decision-making outcome.",
+    "example": "A team agreeing to a bad plan because no one wants to rock the boat.",
+    "tags": [
+      "social",
+      "decision-making",
+      "conformity"
+    ]
+  },
+  {
+    "id": "hindsight_bias",
+    "name": "Hindsight Bias",
+    "shortDescription": "Seeing past events as having been predictable.",
+    "detailedDescription": "The common tendency for people to perceive past events as having been more predictable than they actually were.",
+    "example": "Saying 'I knew it all along' after a surprise event occurs.",
+    "tags": [
+      "memory",
+      "prediction",
+      "perception"
+    ]
+  },
+  {
+    "id": "illusion_of_control",
+    "name": "Illusion of Control",
+    "shortDescription": "The tendency to overestimate one's degree of influence over other external events.",
+    "detailedDescription": "The tendency for people to overestimate their ability to control events; for example, it occurs when someone feels a sense of control over outcomes that they demonstrably do not influence.",
+    "example": "Throwing dice harder to get a higher number.",
+    "tags": [
+      "control",
+      "belief",
+      "superstition"
+    ]
+  },
+  {
+    "id": "information_bias",
+    "name": "Information Bias",
+    "shortDescription": "The tendency to seek information even when it cannot affect action.",
+    "detailedDescription": "The tendency to seek information even when it cannot affect action.",
+    "example": "Ordering more medical tests even though the diagnosis is clear and treatment won't change.",
+    "tags": [
+      "information",
+      "decision-making",
+      "anxiety"
+    ]
+  },
+  {
+    "id": "just_world_hypothesis",
+    "name": "Just-World Hypothesis",
+    "shortDescription": "The cognitive bias that a person's actions are inherently inclined to bring morally fair and fitting consequences to that person.",
+    "detailedDescription": "The cognitive bias that assumes that 'people get what they deserve' – that actions will have morally fair and fitting consequences for the actor.",
+    "example": "Blaming a victim for a crime because 'bad things only happen to bad people'.",
+    "tags": [
+      "justice",
+      "attribution",
+      "belief"
+    ]
+  },
+  {
+    "id": "law_of_triviality",
+    "name": "Law of Triviality",
+    "shortDescription": "Members of an organization give disproportionate weight to trivial issues.",
+    "detailedDescription": "The tendency of members of an organization to give disproportionate weight to trivial issues.",
+    "example": "Spending hours discussing the color of the bike shed while approving a nuclear power plant in minutes.",
+    "tags": [
+      "prioritization",
+      "management",
+      "focus"
+    ]
+  },
+  {
+    "id": "loss_aversion",
+    "name": "Loss Aversion",
+    "shortDescription": "People's tendency to prefer avoiding losses to acquiring equivalent gains.",
+    "detailedDescription": "In cognitive psychology, decision theory, and behavioral economics, loss aversion refers to people's tendency to prefer avoiding losses to acquiring equivalent gains.",
+    "example": "Being more upset about losing ₹100 than happy about finding ₹100.",
+    "tags": [
+      "risk",
+      "value",
+      "emotion"
+    ]
+  },
+  {
+    "id": "mere_exposure_effect",
+    "name": "Mere Exposure Effect",
+    "shortDescription": "People tend to develop a preference for things merely because they are familiar with them.",
+    "detailedDescription": "A psychological phenomenon by which people tend to develop a preference for things merely because they are familiar with them.",
+    "example": "Liking a song only after hearing it ten times on the radio.",
+    "tags": [
+      "preference",
+      "familiarity",
+      "perception"
+    ]
+  },
+  {
+    "id": "misinformation_effect",
+    "name": "Misinformation Effect",
+    "shortDescription": "The impairment in memory for the past that arises after exposure to misleading information.",
+    "detailedDescription": "The impairment in memory for the past that arises after exposure to misleading information.",
+    "example": "Remembering a car as blue because a police officer asked 'was the blue car speeding?', even if it was green.",
+    "tags": [
+      "memory",
+      "suggestion",
+      "accuracy"
+    ]
+  },
+  {
+    "id": "normalcy_bias",
+    "name": "Normalcy Bias",
+    "shortDescription": "The refusal to plan for, or react to, a disaster which has never happened before.",
+    "detailedDescription": "A cognitive bias which leads people to disbelieve or minimize threat warnings.",
+    "example": "Refusing to evacuate during a hurricane warning because 'it's never been that bad before'.",
+    "tags": [
+      "risk",
+      "disaster",
+      "planning"
+    ]
+  },
+  {
+    "id": "omission_bias",
+    "name": "Omission Bias",
+    "shortDescription": "The tendency to judge harmful actions as worse, or less moral, than equally harmful omissions (inactions).",
+    "detailedDescription": "The tendency to judge harmful actions as worse, or less moral, than equally harmful omissions (inactions).",
+    "example": "Thinking it's worse to actively lie than to simply withhold the truth.",
+    "tags": [
+      "morality",
+      "judgment",
+      "action"
+    ]
+  },
+  {
+    "id": "planning_fallacy",
+    "name": "Planning Fallacy",
+    "shortDescription": "Predictions about how much time will be needed to complete a future task display an optimism bias and underestimate the time needed.",
+    "detailedDescription": "A phenomenon in which predictions about how much time will be needed to complete a future task display an optimism bias and underestimate the time needed.",
+    "example": "Thinking you can write a 10-page paper in one night.",
+    "tags": [
+      "time-management",
+      "optimism",
+      "prediction"
+    ]
+  },
+  {
+    "id": "recency_bias",
+    "name": "Recency Bias",
+    "shortDescription": "Giving more weight to recent events over historic ones.",
+    "detailedDescription": "A cognitive bias that favors recent events over historic ones.",
+    "example": "Thinking the stock market will crash because it went down yesterday, ignoring 10 years of growth.",
+    "tags": [
+      "memory",
+      "judgment",
+      "time"
+    ]
+  },
+  {
+    "id": "rhyme_as_reason_effect",
+    "name": "Rhyme-as-Reason Effect",
+    "shortDescription": "A saying or aphorism is judged as more accurate or truthful when it is rewritten to rhyme.",
+    "detailedDescription": "A cognitive bias whereby a saying or aphorism is judged as more accurate or truthful when it is rewritten to rhyme.",
+    "example": "Believing 'An apple a day keeps the doctor away' more because it rhymes.",
+    "tags": [
+      "language",
+      "truth",
+      "perception"
+    ]
+  },
+  {
+    "id": "risk_compensation",
+    "name": "Risk Compensation",
+    "shortDescription": "People typically adjust their behavior in response to the perceived level of risk, becoming more careful where they sense greater risk and less careful if they feel more protected.",
+    "detailedDescription": "A theory which suggests that people typically adjust their behavior in response to the perceived level of risk, becoming more careful where they sense greater risk and less careful if they feel more protected.",
+    "example": "Driving faster because you're wearing a seatbelt.",
+    "tags": [
+      "risk",
+      "behavior",
+      "safety"
+    ]
+  },
+  {
+    "id": "serial_position_effect",
+    "name": "Serial Position Effect",
+    "shortDescription": "The tendency of a person to recall the first and last items in a series best, and the middle items worst.",
+    "detailedDescription": "The tendency of a person to recall the first and last items in a series best, and the middle items worst.",
+    "example": "Remembering only the first and last items on a grocery list.",
+    "tags": [
+      "memory",
+      "learning",
+      "recall"
+    ]
+  }
+]

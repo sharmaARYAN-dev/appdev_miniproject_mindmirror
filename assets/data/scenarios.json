@@ -1,0 +1,583 @@
+[
+  {
+    "id": "scenario_investment_1",
+    "title": "The Hot Stock Tip",
+    "description": "Investment decision scenario",
+    "context": "You've been following TechCorp stock for months. You believe it's undervalued and will rise soon. Today, a financial analyst published a report highlighting several risks with TechCorp, including declining market share and increased competition. However, your friend just told you they're buying more shares because they heard a rumor about a new product launch.",
+    "choices": [
+      {
+        "id": "choice_1",
+        "text": "Buy more shares based on the rumor about the new product",
+        "associatedBiases": [
+          {
+            "biasId": "confirmation_bias",
+            "strength": 0.8
+          },
+          {
+            "biasId": "bandwagon_effect",
+            "strength": 0.6
+          }
+        ],
+        "rationale": "You're seeking information that confirms your existing belief (the rumor) while ignoring contradictory evidence (the analyst report). You're also influenced by your friend's action."
+      },
+      {
+        "id": "choice_2",
+        "text": "Ignore the analyst report and hold your position",
+        "associatedBiases": [
+          {
+            "biasId": "confirmation_bias",
+            "strength": 0.9
+          }
+        ],
+        "rationale": "You're dismissing information that contradicts your belief without proper evaluation."
+      },
+      {
+        "id": "choice_3",
+        "text": "Read the full analyst report and reassess your position",
+        "associatedBiases": [],
+        "rationale": "This is the rational choice. You're seeking complete information before making a decision, considering both positive and negative evidence."
+      },
+      {
+        "id": "choice_4",
+        "text": "Sell immediately based on the analyst report",
+        "associatedBiases": [
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.7
+          }
+        ],
+        "rationale": "You're overreacting to the most recent information without balanced analysis."
+      }
+    ],
+    "tags": [
+      "investment",
+      "finance"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "scenario_project_2",
+    "title": "The Failing Project",
+    "description": "Project management decision",
+    "context": "You've been leading a software project for 8 months. The team has invested significant time and resources, but recent metrics show the project is behind schedule, over budget, and the market need has shifted. Your manager suggests pivoting to a different approach, but that would mean abandoning most of the current work.",
+    "choices": [
+      {
+        "id": "choice_1",
+        "text": "Continue with the current approach to not waste the 8 months of work",
+        "associatedBiases": [
+          {
+            "biasId": "sunk_cost_fallacy",
+            "strength": 0.95
+          }
+        ],
+        "rationale": "You're letting past investment dictate future decisions, even when the current path isn't optimal."
+      },
+      {
+        "id": "choice_2",
+        "text": "Evaluate the pivot objectively based on future costs and benefits only",
+        "associatedBiases": [],
+        "rationale": "This is the rational choice. You're focusing on future value rather than past investment."
+      },
+      {
+        "id": "choice_3",
+        "text": "Ask the team what they want to do and follow the majority",
+        "associatedBiases": [
+          {
+            "biasId": "bandwagon_effect",
+            "strength": 0.6
+          },
+          {
+            "biasId": "sunk_cost_fallacy",
+            "strength": 0.5
+          }
+        ],
+        "rationale": "You're deferring to group opinion rather than making an objective assessment, and the team likely has emotional investment in the current work."
+      }
+    ],
+    "tags": [
+      "project-management",
+      "business"
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "scenario_purchase_3",
+    "title": "The Sale Price",
+    "description": "Shopping decision scenario",
+    "context": "You're shopping for a laptop. The first store you visit has a model originally priced at $1,500, now on sale for $1,200. You haven't researched laptop prices yet, but this seems like a good deal.",
+    "choices": [
+      {
+        "id": "choice_1",
+        "text": "Buy it immediately because it's $300 off",
+        "associatedBiases": [
+          {
+            "biasId": "anchoring_bias",
+            "strength": 0.85
+          }
+        ],
+        "rationale": "You're anchoring to the original $1,500 price without knowing if that's a fair price or if $1,200 is actually a good deal."
+      },
+      {
+        "id": "choice_2",
+        "text": "Research similar laptops at other stores before deciding",
+        "associatedBiases": [],
+        "rationale": "This is the rational choice. You're gathering information to make an informed decision rather than relying on a single reference point."
+      },
+      {
+        "id": "choice_3",
+        "text": "Ask the salesperson if this is a good deal",
+        "associatedBiases": [
+          {
+            "biasId": "anchoring_bias",
+            "strength": 0.6
+          }
+        ],
+        "rationale": "While seeking information is good, the salesperson has a vested interest and you're still anchored to their framing."
+      }
+    ],
+    "tags": [
+      "shopping",
+      "consumer"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "scenario_ipo_india_4",
+    "title": "The IPO Frenzy",
+    "description": "IPO investment decision - Indian market",
+    "context": "A popular food delivery company is launching its IPO on NSE. Everyone in your office WhatsApp group is discussing how they're applying for maximum shares. The media is full of success stories from early investors. However, the company's financials show consistent losses, and market analysts are divided on its valuation.",
+    "choices": [
+      {
+        "id": "choice_1",
+        "text": "Apply for maximum shares because everyone is doing it",
+        "associatedBiases": [
+          {
+            "biasId": "bandwagon_effect",
+            "strength": 0.9
+          },
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.7
+          }
+        ],
+        "rationale": "You're following the crowd and being influenced by recent success stories without analyzing the company's fundamentals."
+      },
+      {
+        "id": "choice_2",
+        "text": "Skip it because IPOs are always overpriced",
+        "associatedBiases": [
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.6
+          }
+        ],
+        "rationale": "You're making a blanket judgment based on past experiences without evaluating this specific opportunity."
+      },
+      {
+        "id": "choice_3",
+        "text": "Research the company's financials, business model, and compare with competitors before deciding",
+        "associatedBiases": [],
+        "rationale": "This is the rational choice. You're making an informed decision based on thorough analysis rather than hype or past experiences."
+      },
+      {
+        "id": "choice_4",
+        "text": "Invest a small amount just to not miss out",
+        "associatedBiases": [
+          {
+            "biasId": "bandwagon_effect",
+            "strength": 0.5
+          }
+        ],
+        "rationale": "While limiting exposure is prudent, you're still making a decision based on FOMO rather than analysis."
+      }
+    ],
+    "tags": [
+      "investment",
+      "indian-market",
+      "ipo"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "scenario_diwali_shopping_5",
+    "title": "The Diwali Sale",
+    "description": "Festival shopping decision",
+    "context": "It's Diwali season and Flipkart's Big Billion Days sale is live. You see a smartphone originally priced at ₹45,000 now at ₹32,999 with an additional 10% bank discount. The timer shows 'Only 2 hours left!' You've been wanting a new phone but haven't researched models yet.",
+    "choices": [
+      {
+        "id": "choice_1",
+        "text": "Buy immediately before the sale ends and stock runs out",
+        "associatedBiases": [
+          {
+            "biasId": "anchoring_bias",
+            "strength": 0.8
+          },
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.7
+          }
+        ],
+        "rationale": "You're anchored to the original price and pressured by artificial scarcity without knowing if it's actually a good deal."
+      },
+      {
+        "id": "choice_2",
+        "text": "Compare prices on Amazon and other sites, check reviews, and verify if the discount is genuine",
+        "associatedBiases": [],
+        "rationale": "This is the rational choice. You're gathering information to make an informed decision despite time pressure."
+      },
+      {
+        "id": "choice_3",
+        "text": "Wait for the next sale because Diwali sales always come back",
+        "associatedBiases": [
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.5
+          }
+        ],
+        "rationale": "While avoiding impulse buying is good, you're making assumptions based on past patterns without evaluating the current opportunity."
+      }
+    ],
+    "tags": [
+      "shopping",
+      "indian-culture",
+      "festivals"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "scenario_news_india_6",
+    "title": "The News Feed",
+    "description": "Political news consumption",
+    "context": "You follow several news channels on social media that align with your political views. Today, they're all reporting a major scandal about the opposition party. Your friend shares an article from a different source that presents contradictory facts and context. You notice your usual sources haven't mentioned these details.",
+    "choices": [
+      {
+        "id": "choice_1",
+        "text": "Dismiss the contradictory article as biased propaganda",
+        "associatedBiases": [
+          {
+            "biasId": "confirmation_bias",
+            "strength": 0.95
+          }
+        ],
+        "rationale": "You're rejecting information that contradicts your existing beliefs without proper evaluation."
+      },
+      {
+        "id": "choice_2",
+        "text": "Read both perspectives and cross-check facts from multiple independent sources",
+        "associatedBiases": [],
+        "rationale": "This is the rational choice. You're seeking complete information from diverse sources before forming an opinion."
+      },
+      {
+        "id": "choice_3",
+        "text": "Share your usual sources' articles to counter the misinformation",
+        "associatedBiases": [
+          {
+            "biasId": "confirmation_bias",
+            "strength": 0.85
+          }
+        ],
+        "rationale": "You're actively promoting information that confirms your beliefs without verifying the full picture."
+      },
+      {
+        "id": "choice_4",
+        "text": "Ignore all political news as it's all biased anyway",
+        "associatedBiases": [
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.6
+          }
+        ],
+        "rationale": "While skepticism is healthy, you're making a blanket judgment that prevents informed civic engagement."
+      }
+    ],
+    "tags": [
+      "politics",
+      "news",
+      "indian-context"
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "scenario_career_india_7",
+    "title": "The Engineering Dilemma",
+    "description": "Career choice decision",
+    "context": "You're in your third year of engineering at a good college. You've spent ₹15 lakhs on education so far. However, you've discovered a passion for filmmaking and have been offered a paid internship at a production house. Your parents insist you complete engineering first, saying 'Don't waste the money and effort we've invested.'",
+    "choices": [
+      {
+        "id": "choice_1",
+        "text": "Continue engineering to not waste the investment, pursue filmmaking later",
+        "associatedBiases": [
+          {
+            "biasId": "sunk_cost_fallacy",
+            "strength": 0.9
+          }
+        ],
+        "rationale": "You're letting past investment dictate your future path, even though your interests and opportunities have changed."
+      },
+      {
+        "id": "choice_2",
+        "text": "Evaluate the filmmaking opportunity objectively based on future career prospects and personal fulfillment",
+        "associatedBiases": [],
+        "rationale": "This is the rational choice. You're focusing on future value and alignment with your goals rather than past costs."
+      },
+      {
+        "id": "choice_3",
+        "text": "Drop out immediately to pursue your passion",
+        "associatedBiases": [
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.7
+          }
+        ],
+        "rationale": "While following your passion is important, you're making a hasty decision without considering all options like completing the degree part-time."
+      },
+      {
+        "id": "choice_4",
+        "text": "Do what most successful people do - complete engineering first",
+        "associatedBiases": [
+          {
+            "biasId": "bandwagon_effect",
+            "strength": 0.6
+          },
+          {
+            "biasId": "sunk_cost_fallacy",
+            "strength": 0.5
+          }
+        ],
+        "rationale": "You're following a conventional path and past investment rather than evaluating what's best for your unique situation."
+      }
+    ],
+    "tags": [
+      "career",
+      "education",
+      "indian-culture"
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": "scenario_property_india_8",
+    "title": "The Property Deal",
+    "description": "Real estate investment decision",
+    "context": "You're looking to buy a 2BHK flat in Bangalore. The builder quotes ₹85 lakhs for a unit. You haven't researched market rates yet, but the builder mentions the project was originally priced at ₹95 lakhs last year. Your colleague bought in the same area for ₹78 lakhs six months ago, but in a different project.",
+    "choices": [
+      {
+        "id": "choice_1",
+        "text": "Negotiate down from ₹85 lakhs, using ₹95 lakhs as the reference point",
+        "associatedBiases": [
+          {
+            "biasId": "anchoring_bias",
+            "strength": 0.85
+          }
+        ],
+        "rationale": "You're anchored to the builder's initial price without knowing if ₹95 lakhs or even ₹85 lakhs reflects fair market value."
+      },
+      {
+        "id": "choice_2",
+        "text": "Research current market rates, compare similar properties, check RERA registration, and then negotiate",
+        "associatedBiases": [],
+        "rationale": "This is the rational choice. You're gathering comprehensive information to determine fair value independently."
+      },
+      {
+        "id": "choice_3",
+        "text": "Offer ₹78 lakhs because that's what your colleague paid",
+        "associatedBiases": [
+          {
+            "biasId": "anchoring_bias",
+            "strength": 0.7
+          }
+        ],
+        "rationale": "You're anchoring to a single data point without considering differences in projects, timing, or market conditions."
+      },
+      {
+        "id": "choice_4",
+        "text": "Buy immediately as Bangalore property always appreciates",
+        "associatedBiases": [
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.8
+          }
+        ],
+        "rationale": "You're relying on past trends without analyzing current market conditions or this specific property's value."
+      }
+    ],
+    "tags": [
+      "real-estate",
+      "investment",
+      "indian-market"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "scenario_gold_india_9",
+    "title": "The Gold Rush",
+    "description": "Gold investment decision",
+    "context": "Gold prices have surged 15% in the last month due to global uncertainty. Your family WhatsApp group is buzzing with messages about buying gold before it goes higher. Your uncle made ₹2 lakhs profit last month. However, financial advisors are warning about a potential correction, and your portfolio already has 30% in gold.",
+    "choices": [
+      {
+        "id": "choice_1",
+        "text": "Buy more gold immediately before prices rise further",
+        "associatedBiases": [
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.85
+          },
+          {
+            "biasId": "bandwagon_effect",
+            "strength": 0.7
+          }
+        ],
+        "rationale": "You're influenced by recent gains and family pressure without considering your portfolio balance or market fundamentals."
+      },
+      {
+        "id": "choice_2",
+        "text": "Sell all gold to book profits before the correction",
+        "associatedBiases": [
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.75
+          }
+        ],
+        "rationale": "You're overreacting to recent warnings without analyzing your long-term investment strategy."
+      },
+      {
+        "id": "choice_3",
+        "text": "Review your overall portfolio allocation, risk tolerance, and investment goals before deciding",
+        "associatedBiases": [],
+        "rationale": "This is the rational choice. You're making decisions based on your personal financial situation rather than market noise."
+      },
+      {
+        "id": "choice_4",
+        "text": "Do what your uncle did since he made profit",
+        "associatedBiases": [
+          {
+            "biasId": "availability_heuristic",
+            "strength": 0.8
+          },
+          {
+            "biasId": "bandwagon_effect",
+            "strength": 0.6
+          }
+        ],
+        "rationale": "You're basing your decision on one person's recent success without considering different circumstances or timing."
+      }
+    ],
+    "tags": [
+      "investment",
+      "gold",
+      "indian-culture"
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "scenario_tech_1",
+    "title": "The Privacy Policy",
+    "description": "Technology and privacy decision",
+    "category": "Technology",
+    "difficulty": "medium",
+    "context": "A new app offers amazing features for free. To use it, you must agree to a 50-page privacy policy that allows the company to collect your location, contacts, photos, and browsing history. All your friends are using it and love it.",
+    "tags": [
+      "technology",
+      "privacy",
+      "social"
+    ],
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Accept immediately since everyone uses it",
+        "associatedBiases": [
+          {
+            "biasId": "bandwagon_effect",
+            "strength": 0.9
+          }
+        ],
+        "rationale": "Following the crowd without considering privacy implications."
+      },
+      {
+        "id": "c2",
+        "text": "Read the privacy policy and decide based on your comfort level",
+        "associatedBiases": [],
+        "rationale": "Rational. Making an informed decision about your data."
+      },
+      {
+        "id": "c3",
+        "text": "Reject it because all apps steal data anyway",
+        "associatedBiases": [
+          {
+            "biasId": "confirmation_bias",
+            "strength": 0.7
+          }
+        ],
+        "rationale": "Generalizing without evaluating this specific case."
+      },
+      {
+        "id": "c4",
+        "text": "Accept because free apps are always worth it",
+        "associatedBiases": [
+          {
+            "biasId": "zero_price_effect",
+            "strength": 0.8
+          }
+        ],
+        "rationale": "Overvaluing free offerings without considering hidden costs."
+      }
+    ]
+  },
+  {
+    "id": "scenario_education_1",
+    "title": "The Coaching Institute",
+    "description": "Education investment decision",
+    "category": "Education",
+    "difficulty": "medium",
+    "context": "You want to prepare for competitive exams. A famous coaching institute costs ₹2 lakhs and claims 90% success rate. A friend who studied there says it was average. Online courses cost ₹20,000 with good reviews but less brand recognition.",
+    "tags": [
+      "education",
+      "investment",
+      "career"
+    ],
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Join the expensive institute because of brand name",
+        "associatedBiases": [
+          {
+            "biasId": "authority_bias",
+            "strength": 0.8
+          },
+          {
+            "biasId": "anchoring_bias",
+            "strength": 0.6
+          }
+        ],
+        "rationale": "Trusting brand over evidence and anchoring on high price as quality indicator."
+      },
+      {
+        "id": "c2",
+        "text": "Research both options, check actual student outcomes, and decide",
+        "associatedBiases": [],
+        "rationale": "Rational. Making evidence-based decision considering multiple factors."
+      },
+      {
+        "id": "c3",
+        "text": "Choose online because it is cheaper",
+        "associatedBiases": [
+          {
+            "biasId": "anchoring_bias",
+            "strength": 0.7
+          }
+        ],
+        "rationale": "Deciding primarily on price without evaluating quality."
+      },
+      {
+        "id": "c4",
+        "text": "Follow your friends choice without research",
+        "associatedBiases": [
+          {
+            "biasId": "bandwagon_effect",
+            "strength": 0.9
+          }
+        ],
+        "rationale": "Making important decisions based on peer influence alone."
+      }
+    ]
+  }
+]
